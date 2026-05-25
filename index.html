@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- this is the header part where all the content take place in the header section -->
+    <header>
+
+        <!-- inside dib there is the main container called as the content-container which contains the folling header1 tag along eith the paragraph tag and lastly there is a button tag which is the sign up btn if we click that we get the form for signing up then the header ends -->
+
+        <div class="content-container">
+
+            <h1>Welcome to the real world</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis ducimus exercitationem recusandae
+                facilis, saepe perferendis? Dolorum vitae a debitis at. Odit ipsam possimus illo voluptates voluptatem
+                suscipit quia! Sit atque repellendus officia placeat impedit?</p>
+            <button class="btn" id="open">Sign Up</button>
+
+        </div>
+    </header>
+
+<!-- there is a main section tag which contains all the other tags class name is given as the modal container -->
+
+    <section class="modal-container" id="modal">
+
+        <!--another sub section tag is used which is named as modal which contains the button tag that is the closing btn  -->
+
+        <section class="modal">
+            <button class="close-btn" id="close">X</button>
+            <!-- here inside the two section tag there is div tag with a class name modal content the main div contains the form tag  -->
+
+            <div class="modal-content">
+                <h1>Sign Up</h1>
+
+                <!-- the form tag contain div inside the div there are label and input tags and the structure of the form is created  -->
+
+                <form class="modal-form">
+                    <div>
+                        <label for="name">Name</label>
+                        <input type="text" id="name" placeholder="Enter Name" class="form-input">
+                    </div>
+                    <div>
+                        <label for="Date Of Birth">Date Of Birth</label>
+                        <input type="date" id="Date Of Birth" placeholder="Enter Date Of Birth" class="form-input">
+                    </div>
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="Enter Email" class="form-input">
+                    </div>
+                    <div>
+                        <label for="password">Password</label>
+                        <input type="password" id="password" placeholder="Enter Password" class="form-input">
+                    </div>
+                    <div>
+                        <label for="Confirm password">Confirm Password</label>
+                        <input type="password" id="password" placeholder="Confirm Password" class="form-input">
+                    </div>
+
+                    <input type="submit" value="Submit" class="submit-btn">
+
+                </form>
+            </div>
+        </section>
+    </section>
+    <footer>
+
+    </footer>
+    <script src="app.js"></script>
+</body>
+
+</html>

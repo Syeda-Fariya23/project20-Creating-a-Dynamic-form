@@ -1,0 +1,147 @@
+* {
+
+    box-sizing: border-box;
+}
+
+:root {
+    --modal-duration: 1s;
+}
+
+
+body {
+    /* in the body we are giving the font-family which changes the writing style 
+     margin as 0 removes all the spacing around the body 
+     transition transform 0.3s ease*/
+
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    transition: transform 0.3s ease;
+}
+
+
+header {
+    /* in the header we are giving a bginage with url and linear gradient helps to burl the image a little bit 
+    bg-repeat :norepeat the image will not repeat occurs only once 
+    bg-position: center this property will assign the image into center
+    bg-size:cover this will cover the whole area */
+
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)), url(https://images.pexels.com/photos/11749925/pexels-photo-11749925.jpeg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+
+.content-container {
+    /* in the content-container which is inside the header we have used the dispaly flex property along with justify-content as center this property will justy the content in center from y direction where as align-item will align the items in center in x direction and we have given the heigh 100vh which is viewport heigh covers 100vh  */
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    height: 100vh;
+}
+
+.content-container h1 {
+    /* inside the header the content container contains the h1 tag where we have changed the font colr to white and increased the font size  */
+
+    color: white;
+    font-size: 4rem;
+}
+
+
+.content-container p {
+    /*  inside the header the content container contains the h1 tag where we have set the width as 600px
+    text-align property we have aligned the text into center in x direction 
+    the margin-bottom provides the space from bottom 
+    line heigh provides the space between each heigh */
+
+    width: 600px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: white;
+    line-height: 25px;
+}
+
+.btn {
+    /* the sign up button we have given the padding 12px from top and bottom and 30px from left and right  */
+
+    padding: 12px 30px;
+    font-size: 1rem;
+    outline: none;
+    border: none;
+    background-color: rgb(106, 100, 143);
+    color: white;
+    cursor: pointer;
+}
+
+.modal-container {
+    /* the model-container is the main container after header where we hvae provided the position as fixed which means it will be fixed and from left right top and bottom as 0  */
+
+    background-color: rgba(0, 0, 0, 0.6);
+    position: fixed;
+    display: none;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.modal {
+    /* inside the main section there is another sub section with a class name as modal  */
+    background-color: white;
+    border-radius: 5px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    position: absolute;
+    overflow: hidden;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);/* using this property and values it will bring the box to center */
+    max-width: 100%;
+    width: 400px;
+}
+.modal-content
+{
+    /* after two sections there is div insid the sub section named as  model-content which provides the padding(space) of 20px from top left right botton  */
+    padding: 20px;
+}
+.modal-form div{
+    /* inside the div there is a form tag which contains the div tag and we have provides the margin as 20px */
+    margin: 20px ;
+}
+.modal-form label{
+    /* inside the div there is a form tag which contains the label tag and we have provides the margin bottom  as 6px provides the spaces from bottom */
+    display: block;
+    margin-bottom: 6px;
+}
+.modal-form .form-input
+{
+    /* provide the width to the form input as 100% */
+    padding: 8px;
+    width: 100%;
+}
+.close-btn
+{
+    /* the closing btn top with provide the space from top and right will provide the space from right which will align the (X)button to the right */
+    background: transparent;
+    border: none;
+    font-size: 20px;
+    position: absolute;
+    top: 5px;
+    right: 10px;
+    cursor: pointer;
+}
+.modal-container .submit-btn{
+
+    padding: 10px 30px;
+    font-weight: bold;
+    background-color: rgb(106, 100, 143);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+/* work of javascript should be nospace bettwen  */
+.modal-container.show-modal
+{
+    display: block;
+}
